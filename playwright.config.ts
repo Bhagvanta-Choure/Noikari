@@ -5,6 +5,8 @@ import 'dotenv/config';
 const testDir = defineBddConfig({
   features: 'tests/UI_Test/feature/**/*.feature',
   steps: ['tests/UI_Test/steps/**/*.ts', 'tests/UI_Test/fixture/**/*.ts'],
+  // features: 'tests/**/*.feature',
+  // steps: ['tests/**/steps/**/*.ts', 'tests/**/fixture/**/*.ts'],
 });
 
 export default defineConfig({
